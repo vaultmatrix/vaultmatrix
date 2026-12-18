@@ -1,0 +1,23 @@
+{
+  "name": "vaultmatrix",
+  "version": "0.1.0",
+  "description": "Obsidian Multi-PDF Evidence Matrix for Obsidian Bases",
+  "main": "main.js",
+  "scripts": {
+    "build": "node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "typecheck": "tsc --noEmit -skipLibCheck",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.2",
+    "obsidian": "^1.9.10",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5",
+    "yaml": "^2.7.0"
+  }
+}
