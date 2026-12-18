@@ -11,9 +11,10 @@ Requires **Obsidian 1.9.0+** (for native Bases). The plugin client is open-sourc
 VaultMatrix is an open-source MIT Obsidian client paired with a paid cloud extraction gateway billed through **Polar.sh** (`vaultmatrix`).
 
 - **Pricing tiers:**
-  - **Free Trial:** `$0` (10 PDFs lifetime + 1 cross-paper synthesis, no card required)
-  - **Starter Pack (one-time):** `$19` (150 PDF credits + 6 syntheses, valid 12 months)
-  - **Pro Monthly:** `$15/mo` (200 PDFs/mo + 10 syntheses/mo)
+  - **Free Trial:** `$0` (10 PDFs lifetime + 1 cross-paper synthesis, no card required) — [Start Free Trial](https://buy.polar.sh/polar_cl_B48GX8R1oXzQR6lJimBk1bIl16ef41J6LREgx4Uh9OP)
+  - **Starter Pack (one-time):** `$19` (150 PDF credits + 6 syntheses, valid 12 months) — [Buy Starter Pack](https://buy.polar.sh/polar_cl_KFRu9ikm11V5eNIg3T9Rmg5LNDudFsSexJgKI2tebRq)
+  - **Pro Monthly:** `$15/mo` (200 PDFs/mo + 10 syntheses/mo) — [Subscribe Pro Monthly](https://buy.polar.sh/polar_cl_h3jynpDakbwwtindTasALX3LhP4AIeBgqr9362JlhKy)
+  - Manage licenses or cancel monthly subscriptions anytime in the [Polar Customer Portal](https://polar.sh/vaultmatrix/portal).
 - **What leaves your device:** Only new or changed PDFs that pass local size and page checks (`<=40` pages, `<=20 MB`) and your active schema JSON are sent over HTTPS when you start a run.
 - **External AI processing:** The VaultMatrix gateway (Google Cloud Run) validates your Polar license key and forwards PDF bytes strictly in RAM to **Google Vertex AI** (`gemini-3.8-flash` on the `global` endpoint, meaning Google may process requests outside your local region). PDF bytes are discarded immediately after extraction, with zero server disk or Cloud Storage retention. Under Google Cloud Service Specific Terms (`§5.2` and `§20(h)`), Vertex AI Customer Data is excluded from Google model training.
 - **What stays local:** SHA-256 deduplication, file-size and page-count checks, and PDF.js verbatim-quote verification run locally inside Obsidian.
@@ -91,7 +92,7 @@ Each generated note stores `vm_pdf_sha256` (content hash of the PDF) and `vm_sch
 4. Enable **VaultMatrix** in **Settings -> Community plugins**.
 
 ### Option 2: Manual GitHub Release Install
-1. Download `manifest.json`, `main.js`, and `styles.css` from the latest GitHub Release at `https://github.com/vaultmatrix/vaultmatrix/releases`.
+1. Download `manifest.json`, `main.js`, and `styles.css` from the latest GitHub Release at `https://github.com/vaultmatrix/vaultmatrix/releases/tag/0.1.0`.
 2. Copy all three files into `<your-vault>/.obsidian/plugins/vaultmatrix/`.
 3. Reload Obsidian and enable **VaultMatrix** in **Settings -> Community plugins**.
 
@@ -106,7 +107,7 @@ Copy `manifest.json`, `main.js`, and `styles.css` into `<your-vault>/.obsidian/p
 
 ## Quick Start
 
-1. Open **Settings -> VaultMatrix** and enter your **Polar License Key** (or free-trial key) and **Gateway Endpoint URL**, then choose your default schema.
+1. Open **Settings -> VaultMatrix**, enter your **Polar License Key**, and set **Gateway Endpoint URL** (blank by default) to `https://vertex-gateway-588698782832.asia-southeast1.run.app`, then choose your default schema.
 2. Click the **VaultMatrix** ribbon icon (or run `VaultMatrix: Extract PDF Folder` from the Command Palette).
 3. Select a vault folder containing PDFs and pick a preset or custom schema.
 4. Open the generated `<Folder>-Matrix.base` to sort/filter rows, audit the `Needs Check` view first, and review `_Synthesis-and-Contradictions.md`.
