@@ -51,7 +51,7 @@ export class ObsidianVaultAdapter implements VaultAdapter {
     const normalized = normalizePath(path);
     const existing = this.vault.getAbstractFileByPath(normalized);
     if (existing instanceof TFile) {
-      await this.vault.modify(existing, content);
+      await this.vault.process(existing, () => content);
     } else {
       await this.vault.create(normalized, content);
     }

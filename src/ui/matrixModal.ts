@@ -136,7 +136,7 @@ export class VaultMatrixModal extends Modal {
     contentEl.empty();
     contentEl.addClass("vaultmatrix-modal");
 
-    contentEl.createEl("h2", { text: "VaultMatrix: Multi-PDF Evidence Matrix" });
+    this.setTitle("Multi-PDF evidence matrix");
     contentEl.createEl("p", {
       cls: "vaultmatrix-muted",
       text: "Extracts PDFs (up to 40 pages / 20 MB) into typed Obsidian Bases notes, verifies quotes locally, and checks cross-paper contradictions."
@@ -375,7 +375,7 @@ export class VaultMatrixModal extends Modal {
       const pct = total > 0 ? Math.min(100, Math.round((current / total) * 100)) : 0;
       progressTrack.show();
       progressTrack.setAttribute("aria-valuenow", String(pct));
-      progressFill.style.width = `${pct}%`;
+      progressFill.setCssProps({ "--vaultmatrix-progress": `${pct}%` });
     };
 
     const appendBadgeRow = (

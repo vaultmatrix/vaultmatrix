@@ -104,7 +104,7 @@
 
 .vaultmatrix-progress-fill {
   height: 100%;
-  width: 0;
+  width: var(--vaultmatrix-progress, 0%);
   background: var(--interactive-accent);
   transition: width 0.2s ease;
 }

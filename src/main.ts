@@ -14,7 +14,7 @@ export default class VaultMatrixPlugin extends Plugin {
     });
 
     this.addCommand({
-      id: "open-vaultmatrix-modal",
+      id: "open-evidence-matrix",
       name: "Extract PDF folder into Bases Matrix",
       callback: () => {
         this.openMatrixModal();

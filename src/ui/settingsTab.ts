@@ -30,16 +30,14 @@ export class VaultMatrixSettingTab extends PluginSettingTab {
     containerEl.empty();
     const settings = this.getSettings();
 
-    containerEl.createEl("h2", { text: "VaultMatrix Settings" });
-
+    new Setting(containerEl).setName("External AI and paid service disclosure").setHeading();
     const disclosure = containerEl.createDiv({ cls: "vaultmatrix-disclosure" });
-    disclosure.createEl("strong", { text: "External AI & Paid Service Disclosure" });
     disclosure.createEl("p", {
       text: "VaultMatrix sends new/changed PDFs (<=40 pages, <=20 MB) to the configured VaultMatrix Cloud Run gateway, which validates your Polar.sh license key and routes the PDF in RAM to Google Vertex AI (gemini-3.8-flash, global endpoint). PDF bytes are never written to server storage and Vertex AI customer data is excluded from Google model training. Quote verification runs 100% locally in Obsidian via PDF.js."
     });
 
     new Setting(containerEl)
-      .setName("Polar License Key")
+      .setName("Polar license key")
       .setDesc("Required for cloud PDF extraction and cross-paper synthesis (purchased via Polar.sh).")
       .addText((text) => {
         text.inputEl.type = "password";
@@ -52,7 +50,7 @@ export class VaultMatrixSettingTab extends PluginSettingTab {
       });
 
     new Setting(containerEl)
-      .setName("Gateway Endpoint URL")
+      .setName("Gateway endpoint URL")
       .setDesc("HTTPS URL of your VaultMatrix Cloud Run gateway.")
       .addText((text) =>
         text
@@ -64,7 +62,7 @@ export class VaultMatrixSettingTab extends PluginSettingTab {
       );
 
     new Setting(containerEl)
-      .setName("Default Schema")
+      .setName("Default schema")
       .setDesc("Preset or custom schema pre-selected when opening VaultMatrix.")
       .addDropdown((dd) => {
         for (const schema of allSchemas(settings.customSchemas)) {

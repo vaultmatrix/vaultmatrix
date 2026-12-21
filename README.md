@@ -2,7 +2,7 @@
 
 Batch-extract a folder of PDFs inside your Obsidian vault into native **Obsidian Bases** (`.base` + typed YAML notes), with local PDF.js verbatim-quote verification, clickable `[[paper.pdf#page=N]]` deep links, and a cross-paper contradiction summary.
 
-Requires **Obsidian 1.9.0+** (for native Bases). The plugin client is open-source under the **MIT License** (`main.js` is ~48.6 KB, compiled without obfuscation).
+Requires **Obsidian 1.9.0+** (for native Bases). The plugin client is open-source under the **MIT License** (`main.js` is ~58.4 KB, compiled without obfuscation).
 
 ---
 
@@ -92,7 +92,7 @@ Each generated note stores `vm_pdf_sha256` (content hash of the PDF) and `vm_sch
 4. Enable **VaultMatrix** in **Settings -> Community plugins**.
 
 ### Option 2: Manual GitHub Release Install
-1. Download `manifest.json`, `main.js`, and `styles.css` from the latest GitHub Release at `https://github.com/vaultmatrix/vaultmatrix/releases/tag/0.1.0`.
+1. Download `manifest.json`, `main.js`, and `styles.css` from the latest GitHub Release at `https://github.com/vaultmatrix/vaultmatrix/releases/tag/0.1.1`.
 2. Copy all three files into `<your-vault>/.obsidian/plugins/vaultmatrix/`.
 3. Reload Obsidian and enable **VaultMatrix** in **Settings -> Community plugins**.
 
