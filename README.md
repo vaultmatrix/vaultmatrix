@@ -92,7 +92,7 @@ Each generated note stores `vm_pdf_sha256` (content hash of the PDF) and `vm_sch
 4. Enable **VaultMatrix** in **Settings -> Community plugins**.
 
 ### Option 2: Manual GitHub Release Install
-1. Download `manifest.json`, `main.js`, and `styles.css` from the latest GitHub Release at `https://github.com/vaultmatrix/vaultmatrix/releases/tag/0.1.1`.
+1. Download `manifest.json`, `main.js`, and `styles.css` from the latest GitHub Release at `https://github.com/vaultmatrix/vaultmatrix/releases/tag/0.1.2`.
 2. Copy all three files into `<your-vault>/.obsidian/plugins/vaultmatrix/`.
 3. Reload Obsidian and enable **VaultMatrix** in **Settings -> Community plugins**.
 

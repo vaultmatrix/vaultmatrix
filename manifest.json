@@ -1,10 +1,10 @@
 {
   "id": "vaultmatrix",
   "name": "VaultMatrix",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "minAppVersion": "1.9.0",
-  "description": "Batch-extract a folder of PDFs into typed Obsidian Bases properties with verbatim-quote verification, page deep links, and cross-paper contradiction synthesis.",
+  "description": "Batch-extract a folder of PDFs into typed Bases properties with verbatim-quote verification, page deep links, and cross-paper contradiction synthesis.",
   "author": "VaultMatrix",
-  "authorUrl": "https://github.com/vaultmatrix/vaultmatrix",
+  "authorUrl": "https://github.com/vaultmatrix",
   "isDesktopOnly": false
 }
